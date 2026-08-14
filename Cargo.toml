@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/secs4rs",
+]
+default-members = ["crates/secs4rs"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/Asuka-00/secs4rs"
+authors = ["secs4rs contributors"]
+
+[workspace.dependencies]
+secs4rs = { path = "crates/secs4rs" }

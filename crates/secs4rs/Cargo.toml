@@ -1,0 +1,18 @@
+[package]
+name = "secs4rs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Idiomatic Rust SECS/GEM stack based on secs4java8"
+readme = "../../README.md"
+keywords = ["secs", "gem", "hsms", "semiconductor", "secs2"]
+categories = ["network-programming", "encoding"]
+
+[dependencies]
+
+[dev-dependencies]
+
+[lib]
+name = "secs4rs"
+path = "src/lib.rs"
